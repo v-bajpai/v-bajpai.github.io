@@ -252,7 +252,7 @@
       linkedin: 'https://www.linkedin.com/in/vedikabajpai',
       resume: 'assets/Vedika_Bajpai_Resume.pdf',
       email: 'https://mail.google.com/mail/?view=cm&fs=1&to=vedikabajpai@gmail.com',
-      otto: 'https://devpost.com/software/otto-celd8s',
+      otto: 'https://otto-money-autopilot.brown-olive-8463.chatgpt.site/',
       datamap: 'https://github.com/v-bajpai/datamap',
       'trading-bot': 'https://v-bajpai.github.io/ai-trading-bot/',
       'impossible-travel': 'https://v-bajpai.github.io/impossible-travel/',
