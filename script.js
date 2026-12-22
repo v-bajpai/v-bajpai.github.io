@@ -253,7 +253,7 @@
       resume: 'assets/Vedika_Bajpai_Resume.pdf',
       email: 'https://mail.google.com/mail/?view=cm&fs=1&to=vedikabajpai@gmail.com',
       otto: 'https://v-bajpai.github.io/OTTO/',
-      datamap: 'https://github.com/v-bajpai/datamap',
+      datamap: 'https://v-bajpai.github.io/datamap/',
       'trading-bot': 'https://v-bajpai.github.io/ai-trading-bot/',
       'impossible-travel': 'https://v-bajpai.github.io/impossible-travel/',
       'usb-forensics': 'https://v-bajpai.github.io/usb-forensics/',
