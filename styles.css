@@ -707,6 +707,14 @@ a.job-company:hover {
   transition: transform 0.2s;
 }
 
+.spot-links .site-link,
+.card-links .site-link {
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  text-decoration: none;
+}
+
 .spot-links a:hover,
 .card-links a:hover {
   transform: translateY(-2px);
