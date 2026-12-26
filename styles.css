@@ -818,7 +818,7 @@ a.job-company:hover {
   }
 
   .spot-split::after {
-    background: linear-gradient(to right, rgba(13, 14, 26, 0.96) 0%, rgba(13, 14, 26, 0.75) 36%, rgba(13, 14, 26, 0) 48%);
+    background: linear-gradient(to right, rgba(13, 14, 26, 0.96) 0%, rgba(13, 14, 26, 0.93) 41%, rgba(13, 14, 26, 0) 55%);
   }
 
   .spot-split .spot-img {
