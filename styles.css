@@ -4,6 +4,7 @@
    ========================================================================== */
 
 :root {
+  color-scheme: dark;
   --bg-dark: #090a14;
   --bg: #11121f;
   --bg-light: #1e2036;
@@ -715,6 +716,11 @@ a.job-company:hover {
   text-decoration: none;
 }
 
+.spot-note {
+  color: var(--light-slate);
+  font-size: 15px;
+}
+
 .spot-links a:hover,
 .card-links a:hover {
   transform: translateY(-2px);
@@ -991,12 +997,6 @@ a.job-company:hover {
   color: var(--slate);
   font-size: 16px;
   text-align: center;
-}
-
-.credit-note {
-  margin-top: 6px;
-  font-size: 13px;
-  opacity: 0.7;
 }
 
 /* ==========================================================================

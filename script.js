@@ -24,6 +24,27 @@
     });
   });
 
+  /* ---------------- Highlight the current section in the nav ---------------- */
+  (function sectionSpy() {
+    var links = $$('.nav-menu a'), sections = $$('main > section'), queued = false;
+    function update() {
+      queued = false;
+      var line = window.innerHeight * 0.4, current = sections[0];
+      sections.forEach(function (s) { if (s.getBoundingClientRect().top <= line) current = s; });
+      // the last section is short, so it may never reach the line on tall screens
+      if (window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) current = sections[sections.length - 1];
+      links.forEach(function (a) {
+        var on = a.getAttribute('href') === '#' + current.id;
+        a.classList.toggle('is-current', on);
+        if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+      });
+    }
+    function queue() { if (!queued) { queued = true; requestAnimationFrame(update); } }
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    update();
+  })();
+
   /* ---------------- Typed title ---------------- */
   (function typeTitle() {
     if (reduceMotion) return; // the full title is already in the page
@@ -111,7 +132,7 @@
     var current = 0, timer = null;
     slides.forEach(function (s, i) {
       var b = document.createElement('button');
-      b.setAttribute('aria-label', 'Show project ' + (i + 1));
+      b.setAttribute('aria-label', 'Show ' + $('.spot-title', s).textContent);
       b.addEventListener('click', function () { go(i); restart(); });
       dots.appendChild(b);
     });
@@ -290,7 +311,7 @@
         jump('experience');
       },
       projects: function () {
-        print('otto            autonomous money management agent (Technica 2026)\ndatamap         maps which services receive user data (hackathon finalist)\ntrippy-tacos    finds local events for a taco truck, on a heatmap\ncoffee-club     website for Coffee Club @ UMD\nclass-monitor   pings my phone when a full class opens up\ntrading-bot     trades on the mood of the news, with fake money\ngeoguard        flags logins no one could make in person\nusb-forensics   recovers a deleted file from a USB stick\none-hacked-account  shows how far one stolen password can spread\nspot-the-phish  a 60-second game of real emails and scams\ndesk-guard      phone alerts when someone touches my desk (in progress)');
+        print('otto                autonomous money management agent (Technica 2026)\ndatamap             maps which services receive user data (hackathon finalist)\ntrippy-tacos        finds local events for a taco truck, on a heatmap\ncoffee-club         website for Coffee Club @ UMD\nclass-monitor       pings my phone when a full class opens up\ntrading-bot         trades on the mood of the news, with fake money\ngeoguard            flags logins no one could make in person\nusb-forensics       recovers a deleted file from a USB stick\none-hacked-account  shows how far one stolen password can spread\nspot-the-phish      a 60-second game of real emails and scams\ndesk-guard          phone alerts when someone touches my desk (in progress)');
         print('Try: open otto', 't-accent');
         jump('software');
       },
@@ -300,7 +321,8 @@
       certs: function () { print('CompTIA Security+ (SY0-701), April 2025'); jump('security'); },
       contact: function () { print('email     vedikabajpai@gmail.com\nlinkedin  linkedin.com/in/vedikabajpai\ngithub    github.com/v-bajpai'); },
       open: function (arg) {
-        if (!arg || !has(LINKS, arg)) { print('usage: open <' + Object.keys(LINKS).join('|') + '>', 't-warn'); return; }
+        if (arg === 'trippy-tacos') { print('trippy-tacos is a private team project, so there is no link to open.', 't-warn'); return; }
+        if (!arg || !has(LINKS, arg)) { print('usage: open <' + Object.keys(LINKS).filter(function (k) { return k !== 'impossible-travel'; }).join('|') + '>', 't-warn'); return; }
         print('Opening ' + arg + '...');
         window.open(LINKS[arg], '_blank', 'noopener');
       },
