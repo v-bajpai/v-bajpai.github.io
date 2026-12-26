@@ -255,6 +255,7 @@
       otto: 'https://v-bajpai.github.io/OTTO/',
       datamap: 'https://v-bajpai.github.io/datamap/',
       'trading-bot': 'https://v-bajpai.github.io/ai-trading-bot/',
+      'geoguard': 'https://v-bajpai.github.io/impossible-travel/',
       'impossible-travel': 'https://v-bajpai.github.io/impossible-travel/',
       'usb-forensics': 'https://v-bajpai.github.io/usb-forensics/',
       'one-hacked-account': 'https://v-bajpai.github.io/one-hacked-account/',
@@ -277,7 +278,7 @@
     var commands = {
       help: function () {
         print('Available commands:', 't-accent');
-        print('  whoami        who is this\n  about         jump to about me\n  experience    where I have worked\n  projects      things I have built\n  skills        tools I use\n  certs         certifications\n  contact       how to reach me\n  open <name>   github, linkedin, resume, email, otto, datamap,\n                coffee-club, class-monitor, trading-bot,\n                impossible-travel, usb-forensics,\n                one-hacked-account, spot-the-phish, desk-guard\n  clear         clear the screen\n  exit          close the terminal');
+        print('  whoami        who is this\n  about         jump to about me\n  experience    where I have worked\n  projects      things I have built\n  skills        tools I use\n  certs         certifications\n  contact       how to reach me\n  open <name>   github, linkedin, resume, email, otto, datamap,\n                coffee-club, class-monitor, trading-bot,\n                geoguard, usb-forensics,\n                one-hacked-account, spot-the-phish, desk-guard\n  clear         clear the screen\n  exit          close the terminal');
       },
       whoami: function () {
         print('vedika bajpai', 't-accent');
@@ -289,7 +290,7 @@
         jump('experience');
       },
       projects: function () {
-        print('otto            autonomous money management agent (Technica 2026)\ndatamap         maps which services receive user data (hackathon finalist)\ntrippy-tacos    finds local events for a taco truck, on a heatmap\ncoffee-club     website for Coffee Club @ UMD\nclass-monitor   pings my phone when a full class opens up\ntrading-bot     trades on the mood of the news, with fake money\nimpossible-travel  flags logins no one could make in person\nusb-forensics   recovers a deleted file from a USB stick\none-hacked-account  shows how far one stolen password can spread\nspot-the-phish  a 60-second game of real emails and scams\ndesk-guard      phone alerts when someone touches my desk (in progress)');
+        print('otto            autonomous money management agent (Technica 2026)\ndatamap         maps which services receive user data (hackathon finalist)\ntrippy-tacos    finds local events for a taco truck, on a heatmap\ncoffee-club     website for Coffee Club @ UMD\nclass-monitor   pings my phone when a full class opens up\ntrading-bot     trades on the mood of the news, with fake money\ngeoguard        flags logins no one could make in person\nusb-forensics   recovers a deleted file from a USB stick\none-hacked-account  shows how far one stolen password can spread\nspot-the-phish  a 60-second game of real emails and scams\ndesk-guard      phone alerts when someone touches my desk (in progress)');
         print('Try: open otto', 't-accent');
         jump('software');
       },
