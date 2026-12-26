@@ -170,8 +170,8 @@
     });
 
     function colour(t) {
-      // sparse characters are dim, dense ones are bright mint
-      return 'rgba(100,255,218,' + (0.28 + 0.72 * t).toFixed(2) + ')';
+      // sparse characters are dim, dense ones are bright lavender
+      return 'rgba(185,165,255,' + (0.28 + 0.72 * t).toFixed(2) + ')';
     }
     var buckets = {};
     particles.forEach(function (p) { (buckets[p.ch] = buckets[p.ch] || []).push(p); });
